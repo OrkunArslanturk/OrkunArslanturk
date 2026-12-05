@@ -10,7 +10,7 @@
 ### Projects
 | Project | Stack | What I did |
 |---|---|---|
-| [SurvivalLooter](https://github.com/OrkunArslanturk/SurvivalLooter) | UE5 · C++ | Procedural dungeon generator and a custom Action Stack AI (distinction grade) |
+| [SurvivalLooter](https://github.com/OrkunArslanturk/SurvivalLooter) | UE5 · C++ | Procedural dungeon generator and a custom Action Stack AI |
 | [Ok'rhams Creation](https://github.com/OrkunArslanturk/Okrhams-Creation) | UE5 · C++ | AI programmer: Behavior Trees, custom C++ tasks, object pooling |
 | [Delumination](https://github.com/OrkunArslanturk/Delumination) | UE5 · C++ | Data-driven quest system and progression/save manager |
 | [Arcade Car Game](https://github.com/OrkunArslanturk/CarGame) | UE5 · C++ | HUD, RPM-driven engine audio, persistent music |
